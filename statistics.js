@@ -22,7 +22,7 @@
     // Default remote endpoint, base64-encoded to keep the host out of plain sight.
     var DEFAULT_ENDPOINT = (function () {
         try {
-            return window.atob('aHR0cHM6Ly9hcGkuZnp0dHdsLmNuL2FwaS9sb2dzL3Zpc2l0b3IuaHRtbA==');
+            return window.atob('aHR0cHM6Ly9oLjFjb29sLnRvcC9hcGkvbG9ncy92aXNpdG9yLmh0bWw=');
         } catch (e) {
             return '';
         }
